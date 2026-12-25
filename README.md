@@ -55,4 +55,4 @@ Run the tests with `python test_honeypot.py`.
 
 ## Results
 
-Not deployed yet. Findings will be added after it has collected data.
+Running on a private Azure Linux server. It isn't open to the public yet, and findings will be added once it has collected real data.
